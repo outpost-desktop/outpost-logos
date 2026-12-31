@@ -11,17 +11,19 @@ Approved direction: **F — Stacked Signature**. Revised to match the website’
 - `previews/index.html`: local gallery on light and dark backgrounds. Preview backgrounds are not included in exports.
 - `exports.json`: exact PNG file names and dimensions (85 PNG files).
 
+Every logo must retain the yellow upper-right outline (`#FFB12D`) and its soft blur/glow. This is part of the logo, including black, white, and gold variants. Only the other three tiles and lettering change color.
+
 Each layout comes in five color variants:
 
 | Filename suffix | Intended use | Main color | Accent |
 | --- | --- | --- | --- |
 | `dark` | Dark backgrounds | Ivory `#F4EFE5` | Gold `#FFB12D` |
-| `light` | Light backgrounds | Forest `#102018` | Dark gold `#A56A00` |
-| `black` | Single-color printing on light backgrounds | Black | Black |
-| `white` | Reversed single-color artwork | White | White |
-| `gold` | Gold-only artwork on dark backgrounds | Gold `#FFB12D` | Gold |
+| `light` | Light backgrounds | Forest `#102018` | Yellow `#FFB12D` |
+| `black` | Black lettering and tiles on light backgrounds | Black | Yellow `#FFB12D` |
+| `white` | White lettering and tiles on dark backgrounds | White | Yellow `#FFB12D` |
+| `gold` | Gold lettering and tiles on dark backgrounds | Gold `#FFB12D` | Yellow `#FFB12D` with glow |
 
-Use icon-only versions at small sizes. The icon stroke is slightly heavier than the larger signatures for legibility. Do not stretch the artwork or add a background to transparent masters. The light version uses darker gold to improve contrast. These files are the approved F direction translated into consistent vector geometry, rather than traced pixels from the concept sheet.
+Use icon-only versions at small sizes. The icon stroke is slightly heavier than the larger signatures for legibility. Do not stretch the artwork or add a background to transparent masters. The accent color and glow remain the same on both light and dark backgrounds. These files are the approved F direction translated into consistent vector geometry, rather than traced pixels from the concept sheet.
 
 ## Rebuild
 

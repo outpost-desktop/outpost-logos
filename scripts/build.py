@@ -16,11 +16,11 @@ def lettering(text,font,size,spacing,cx,baseline,color,maxwidth):
  return f'<g fill="{color}">'+''.join(pieces)+'</g>'
 def mark(x,y,size,fg,accent,stroke=2):
  # Native greeter: 91px tiles, 13px gap/radius, 2px border.
- colored=fg!=accent
- glow=(f'<rect x="134" y="30" width="91" height="91" rx="13" fill="{accent}" opacity=".32" filter="url(#accent-glow)"/>' if colored else '')
- rects=''.join(f'<rect x="{xx}" y="{yy}" width="91" height="91" rx="13" fill="{accent if colored and i==1 else "none"}" fill-opacity="{.22 if colored and i==1 else 1}" stroke="{accent if i==1 else fg}"/>' for i,(xx,yy) in enumerate([(30,30),(134,30),(30,134),(134,134)]))
+ # The upper-right yellow outline and glow are mandatory in every variant.
+ glow=f'<rect x="134" y="30" width="91" height="91" rx="13" fill="none" stroke="{accent}" stroke-width="8" opacity=".58" filter="url(#accent-glow)"/>'
+ rects=''.join(f'<rect x="{xx}" y="{yy}" width="91" height="91" rx="13" fill="{accent if i==1 else "none"}" fill-opacity="{.22 if i==1 else 1}" stroke="{accent if i==1 else fg}"/>' for i,(xx,yy) in enumerate([(30,30),(134,30),(30,134),(134,134)]))
  return f'<g transform="translate({x} {y}) scale({size/256})" stroke-width="{stroke}">{glow}{rects}</g>'
-colors={'dark':('#F4EFE5','#FFB12D'),'light':('#102018','#A56A00'),'black':('#000000','#000000'),'white':('#FFFFFF','#FFFFFF'),'gold':('#FFB12D','#FFB12D')}
+colors={'dark':('#F4EFE5','#FFB12D'),'light':('#102018','#FFB12D'),'black':('#000000','#FFB12D'),'white':('#FFFFFF','#FFB12D'),'gold':('#FFB12D','#FFB12D')}
 manifest=[]
 for variant,(fg,accent) in colors.items():
  for layout in ['icon','stacked','horizontal']:
