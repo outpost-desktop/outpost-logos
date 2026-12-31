@@ -1,0 +1,512 @@
+[
+  {
+    "source": "svg/outpost-icon-dark.svg",
+    "target": "png/icon/outpost-icon-dark-16.png",
+    "width": 16,
+    "height": 16
+  },
+  {
+    "source": "svg/outpost-icon-dark.svg",
+    "target": "png/icon/outpost-icon-dark-24.png",
+    "width": 24,
+    "height": 24
+  },
+  {
+    "source": "svg/outpost-icon-dark.svg",
+    "target": "png/icon/outpost-icon-dark-32.png",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "source": "svg/outpost-icon-dark.svg",
+    "target": "png/icon/outpost-icon-dark-48.png",
+    "width": 48,
+    "height": 48
+  },
+  {
+    "source": "svg/outpost-icon-dark.svg",
+    "target": "png/icon/outpost-icon-dark-64.png",
+    "width": 64,
+    "height": 64
+  },
+  {
+    "source": "svg/outpost-icon-dark.svg",
+    "target": "png/icon/outpost-icon-dark-128.png",
+    "width": 128,
+    "height": 128
+  },
+  {
+    "source": "svg/outpost-icon-dark.svg",
+    "target": "png/icon/outpost-icon-dark-256.png",
+    "width": 256,
+    "height": 256
+  },
+  {
+    "source": "svg/outpost-icon-dark.svg",
+    "target": "png/icon/outpost-icon-dark-512.png",
+    "width": 512,
+    "height": 512
+  },
+  {
+    "source": "svg/outpost-icon-dark.svg",
+    "target": "png/icon/outpost-icon-dark-1024.png",
+    "width": 1024,
+    "height": 1024
+  },
+  {
+    "source": "svg/outpost-stacked-dark.svg",
+    "target": "png/stacked/outpost-stacked-dark-256.png",
+    "width": 256,
+    "height": 256
+  },
+  {
+    "source": "svg/outpost-stacked-dark.svg",
+    "target": "png/stacked/outpost-stacked-dark-512.png",
+    "width": 512,
+    "height": 512
+  },
+  {
+    "source": "svg/outpost-stacked-dark.svg",
+    "target": "png/stacked/outpost-stacked-dark-1024.png",
+    "width": 1024,
+    "height": 1024
+  },
+  {
+    "source": "svg/outpost-stacked-dark.svg",
+    "target": "png/stacked/outpost-stacked-dark-2048.png",
+    "width": 2048,
+    "height": 2048
+  },
+  {
+    "source": "svg/outpost-horizontal-dark.svg",
+    "target": "png/horizontal/outpost-horizontal-dark-480.png",
+    "width": 480,
+    "height": 128
+  },
+  {
+    "source": "svg/outpost-horizontal-dark.svg",
+    "target": "png/horizontal/outpost-horizontal-dark-960.png",
+    "width": 960,
+    "height": 256
+  },
+  {
+    "source": "svg/outpost-horizontal-dark.svg",
+    "target": "png/horizontal/outpost-horizontal-dark-1920.png",
+    "width": 1920,
+    "height": 512
+  },
+  {
+    "source": "svg/outpost-horizontal-dark.svg",
+    "target": "png/horizontal/outpost-horizontal-dark-3840.png",
+    "width": 3840,
+    "height": 1024
+  },
+  {
+    "source": "svg/outpost-icon-light.svg",
+    "target": "png/icon/outpost-icon-light-16.png",
+    "width": 16,
+    "height": 16
+  },
+  {
+    "source": "svg/outpost-icon-light.svg",
+    "target": "png/icon/outpost-icon-light-24.png",
+    "width": 24,
+    "height": 24
+  },
+  {
+    "source": "svg/outpost-icon-light.svg",
+    "target": "png/icon/outpost-icon-light-32.png",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "source": "svg/outpost-icon-light.svg",
+    "target": "png/icon/outpost-icon-light-48.png",
+    "width": 48,
+    "height": 48
+  },
+  {
+    "source": "svg/outpost-icon-light.svg",
+    "target": "png/icon/outpost-icon-light-64.png",
+    "width": 64,
+    "height": 64
+  },
+  {
+    "source": "svg/outpost-icon-light.svg",
+    "target": "png/icon/outpost-icon-light-128.png",
+    "width": 128,
+    "height": 128
+  },
+  {
+    "source": "svg/outpost-icon-light.svg",
+    "target": "png/icon/outpost-icon-light-256.png",
+    "width": 256,
+    "height": 256
+  },
+  {
+    "source": "svg/outpost-icon-light.svg",
+    "target": "png/icon/outpost-icon-light-512.png",
+    "width": 512,
+    "height": 512
+  },
+  {
+    "source": "svg/outpost-icon-light.svg",
+    "target": "png/icon/outpost-icon-light-1024.png",
+    "width": 1024,
+    "height": 1024
+  },
+  {
+    "source": "svg/outpost-stacked-light.svg",
+    "target": "png/stacked/outpost-stacked-light-256.png",
+    "width": 256,
+    "height": 256
+  },
+  {
+    "source": "svg/outpost-stacked-light.svg",
+    "target": "png/stacked/outpost-stacked-light-512.png",
+    "width": 512,
+    "height": 512
+  },
+  {
+    "source": "svg/outpost-stacked-light.svg",
+    "target": "png/stacked/outpost-stacked-light-1024.png",
+    "width": 1024,
+    "height": 1024
+  },
+  {
+    "source": "svg/outpost-stacked-light.svg",
+    "target": "png/stacked/outpost-stacked-light-2048.png",
+    "width": 2048,
+    "height": 2048
+  },
+  {
+    "source": "svg/outpost-horizontal-light.svg",
+    "target": "png/horizontal/outpost-horizontal-light-480.png",
+    "width": 480,
+    "height": 128
+  },
+  {
+    "source": "svg/outpost-horizontal-light.svg",
+    "target": "png/horizontal/outpost-horizontal-light-960.png",
+    "width": 960,
+    "height": 256
+  },
+  {
+    "source": "svg/outpost-horizontal-light.svg",
+    "target": "png/horizontal/outpost-horizontal-light-1920.png",
+    "width": 1920,
+    "height": 512
+  },
+  {
+    "source": "svg/outpost-horizontal-light.svg",
+    "target": "png/horizontal/outpost-horizontal-light-3840.png",
+    "width": 3840,
+    "height": 1024
+  },
+  {
+    "source": "svg/outpost-icon-black.svg",
+    "target": "png/icon/outpost-icon-black-16.png",
+    "width": 16,
+    "height": 16
+  },
+  {
+    "source": "svg/outpost-icon-black.svg",
+    "target": "png/icon/outpost-icon-black-24.png",
+    "width": 24,
+    "height": 24
+  },
+  {
+    "source": "svg/outpost-icon-black.svg",
+    "target": "png/icon/outpost-icon-black-32.png",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "source": "svg/outpost-icon-black.svg",
+    "target": "png/icon/outpost-icon-black-48.png",
+    "width": 48,
+    "height": 48
+  },
+  {
+    "source": "svg/outpost-icon-black.svg",
+    "target": "png/icon/outpost-icon-black-64.png",
+    "width": 64,
+    "height": 64
+  },
+  {
+    "source": "svg/outpost-icon-black.svg",
+    "target": "png/icon/outpost-icon-black-128.png",
+    "width": 128,
+    "height": 128
+  },
+  {
+    "source": "svg/outpost-icon-black.svg",
+    "target": "png/icon/outpost-icon-black-256.png",
+    "width": 256,
+    "height": 256
+  },
+  {
+    "source": "svg/outpost-icon-black.svg",
+    "target": "png/icon/outpost-icon-black-512.png",
+    "width": 512,
+    "height": 512
+  },
+  {
+    "source": "svg/outpost-icon-black.svg",
+    "target": "png/icon/outpost-icon-black-1024.png",
+    "width": 1024,
+    "height": 1024
+  },
+  {
+    "source": "svg/outpost-stacked-black.svg",
+    "target": "png/stacked/outpost-stacked-black-256.png",
+    "width": 256,
+    "height": 256
+  },
+  {
+    "source": "svg/outpost-stacked-black.svg",
+    "target": "png/stacked/outpost-stacked-black-512.png",
+    "width": 512,
+    "height": 512
+  },
+  {
+    "source": "svg/outpost-stacked-black.svg",
+    "target": "png/stacked/outpost-stacked-black-1024.png",
+    "width": 1024,
+    "height": 1024
+  },
+  {
+    "source": "svg/outpost-stacked-black.svg",
+    "target": "png/stacked/outpost-stacked-black-2048.png",
+    "width": 2048,
+    "height": 2048
+  },
+  {
+    "source": "svg/outpost-horizontal-black.svg",
+    "target": "png/horizontal/outpost-horizontal-black-480.png",
+    "width": 480,
+    "height": 128
+  },
+  {
+    "source": "svg/outpost-horizontal-black.svg",
+    "target": "png/horizontal/outpost-horizontal-black-960.png",
+    "width": 960,
+    "height": 256
+  },
+  {
+    "source": "svg/outpost-horizontal-black.svg",
+    "target": "png/horizontal/outpost-horizontal-black-1920.png",
+    "width": 1920,
+    "height": 512
+  },
+  {
+    "source": "svg/outpost-horizontal-black.svg",
+    "target": "png/horizontal/outpost-horizontal-black-3840.png",
+    "width": 3840,
+    "height": 1024
+  },
+  {
+    "source": "svg/outpost-icon-white.svg",
+    "target": "png/icon/outpost-icon-white-16.png",
+    "width": 16,
+    "height": 16
+  },
+  {
+    "source": "svg/outpost-icon-white.svg",
+    "target": "png/icon/outpost-icon-white-24.png",
+    "width": 24,
+    "height": 24
+  },
+  {
+    "source": "svg/outpost-icon-white.svg",
+    "target": "png/icon/outpost-icon-white-32.png",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "source": "svg/outpost-icon-white.svg",
+    "target": "png/icon/outpost-icon-white-48.png",
+    "width": 48,
+    "height": 48
+  },
+  {
+    "source": "svg/outpost-icon-white.svg",
+    "target": "png/icon/outpost-icon-white-64.png",
+    "width": 64,
+    "height": 64
+  },
+  {
+    "source": "svg/outpost-icon-white.svg",
+    "target": "png/icon/outpost-icon-white-128.png",
+    "width": 128,
+    "height": 128
+  },
+  {
+    "source": "svg/outpost-icon-white.svg",
+    "target": "png/icon/outpost-icon-white-256.png",
+    "width": 256,
+    "height": 256
+  },
+  {
+    "source": "svg/outpost-icon-white.svg",
+    "target": "png/icon/outpost-icon-white-512.png",
+    "width": 512,
+    "height": 512
+  },
+  {
+    "source": "svg/outpost-icon-white.svg",
+    "target": "png/icon/outpost-icon-white-1024.png",
+    "width": 1024,
+    "height": 1024
+  },
+  {
+    "source": "svg/outpost-stacked-white.svg",
+    "target": "png/stacked/outpost-stacked-white-256.png",
+    "width": 256,
+    "height": 256
+  },
+  {
+    "source": "svg/outpost-stacked-white.svg",
+    "target": "png/stacked/outpost-stacked-white-512.png",
+    "width": 512,
+    "height": 512
+  },
+  {
+    "source": "svg/outpost-stacked-white.svg",
+    "target": "png/stacked/outpost-stacked-white-1024.png",
+    "width": 1024,
+    "height": 1024
+  },
+  {
+    "source": "svg/outpost-stacked-white.svg",
+    "target": "png/stacked/outpost-stacked-white-2048.png",
+    "width": 2048,
+    "height": 2048
+  },
+  {
+    "source": "svg/outpost-horizontal-white.svg",
+    "target": "png/horizontal/outpost-horizontal-white-480.png",
+    "width": 480,
+    "height": 128
+  },
+  {
+    "source": "svg/outpost-horizontal-white.svg",
+    "target": "png/horizontal/outpost-horizontal-white-960.png",
+    "width": 960,
+    "height": 256
+  },
+  {
+    "source": "svg/outpost-horizontal-white.svg",
+    "target": "png/horizontal/outpost-horizontal-white-1920.png",
+    "width": 1920,
+    "height": 512
+  },
+  {
+    "source": "svg/outpost-horizontal-white.svg",
+    "target": "png/horizontal/outpost-horizontal-white-3840.png",
+    "width": 3840,
+    "height": 1024
+  },
+  {
+    "source": "svg/outpost-icon-gold.svg",
+    "target": "png/icon/outpost-icon-gold-16.png",
+    "width": 16,
+    "height": 16
+  },
+  {
+    "source": "svg/outpost-icon-gold.svg",
+    "target": "png/icon/outpost-icon-gold-24.png",
+    "width": 24,
+    "height": 24
+  },
+  {
+    "source": "svg/outpost-icon-gold.svg",
+    "target": "png/icon/outpost-icon-gold-32.png",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "source": "svg/outpost-icon-gold.svg",
+    "target": "png/icon/outpost-icon-gold-48.png",
+    "width": 48,
+    "height": 48
+  },
+  {
+    "source": "svg/outpost-icon-gold.svg",
+    "target": "png/icon/outpost-icon-gold-64.png",
+    "width": 64,
+    "height": 64
+  },
+  {
+    "source": "svg/outpost-icon-gold.svg",
+    "target": "png/icon/outpost-icon-gold-128.png",
+    "width": 128,
+    "height": 128
+  },
+  {
+    "source": "svg/outpost-icon-gold.svg",
+    "target": "png/icon/outpost-icon-gold-256.png",
+    "width": 256,
+    "height": 256
+  },
+  {
+    "source": "svg/outpost-icon-gold.svg",
+    "target": "png/icon/outpost-icon-gold-512.png",
+    "width": 512,
+    "height": 512
+  },
+  {
+    "source": "svg/outpost-icon-gold.svg",
+    "target": "png/icon/outpost-icon-gold-1024.png",
+    "width": 1024,
+    "height": 1024
+  },
+  {
+    "source": "svg/outpost-stacked-gold.svg",
+    "target": "png/stacked/outpost-stacked-gold-256.png",
+    "width": 256,
+    "height": 256
+  },
+  {
+    "source": "svg/outpost-stacked-gold.svg",
+    "target": "png/stacked/outpost-stacked-gold-512.png",
+    "width": 512,
+    "height": 512
+  },
+  {
+    "source": "svg/outpost-stacked-gold.svg",
+    "target": "png/stacked/outpost-stacked-gold-1024.png",
+    "width": 1024,
+    "height": 1024
+  },
+  {
+    "source": "svg/outpost-stacked-gold.svg",
+    "target": "png/stacked/outpost-stacked-gold-2048.png",
+    "width": 2048,
+    "height": 2048
+  },
+  {
+    "source": "svg/outpost-horizontal-gold.svg",
+    "target": "png/horizontal/outpost-horizontal-gold-480.png",
+    "width": 480,
+    "height": 128
+  },
+  {
+    "source": "svg/outpost-horizontal-gold.svg",
+    "target": "png/horizontal/outpost-horizontal-gold-960.png",
+    "width": 960,
+    "height": 256
+  },
+  {
+    "source": "svg/outpost-horizontal-gold.svg",
+    "target": "png/horizontal/outpost-horizontal-gold-1920.png",
+    "width": 1920,
+    "height": 512
+  },
+  {
+    "source": "svg/outpost-horizontal-gold.svg",
+    "target": "png/horizontal/outpost-horizontal-gold-3840.png",
+    "width": 3840,
+    "height": 1024
+  }
+]
