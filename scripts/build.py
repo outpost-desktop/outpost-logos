@@ -1,11 +1,11 @@
-"""Build approved F direction. Requires fonttools; pass local font paths."""
+"""Build F layouts with the website-native mark and lettering. Requires fonttools; pass local font paths."""
 from pathlib import Path
 import argparse,json
 from fontTools.ttLib import TTFont
 from fontTools.pens.svgPathPen import SVGPathPen
-p=argparse.ArgumentParser();p.add_argument('--regular',required=True);p.add_argument('--bold',required=True);a=p.parse_args()
+p=argparse.ArgumentParser();p.add_argument('--regular',required=True);a=p.parse_args()
 root=Path(__file__).resolve().parents[1]
-fonts={k:TTFont(v) for k,v in [('regular',a.regular),('bold',a.bold)]}
+fonts={'regular':TTFont(a.regular)}
 def lettering(text,font,size,spacing,cx,baseline,color,maxwidth):
  f=fonts[font]; gs=f.getGlyphSet();cmap=f.getBestCmap();scale=size/f['head'].unitsPerEm
  widths=[gs[cmap[ord(c)]].width*scale for c in text]; width=sum(widths)+spacing*(len(text)-1)
@@ -14,20 +14,23 @@ def lettering(text,font,size,spacing,cx,baseline,color,maxwidth):
   pen=SVGPathPen(gs);gs[cmap[ord(c)]].draw(pen)
   pieces.append(f'<path transform="translate({x:.4f} {baseline}) scale({scale*fit:.6f} {-scale*fit:.6f})" d="{pen.getCommands()}"/>');x+=(w+spacing)*fit
  return f'<g fill="{color}">'+''.join(pieces)+'</g>'
-def mark(x,y,size,fg,accent,stroke=10):
- rects=''.join(f'<rect x="{xx}" y="{yy}" width="92" height="92" rx="20" stroke="{accent if i==1 else fg}"/>' for i,(xx,yy) in enumerate([(24,24),(140,24),(24,140),(140,140)]))
- return f'<g transform="translate({x} {y}) scale({size/256})" fill="none" stroke-width="{stroke}">{rects}</g>'
-colors={'dark':('#F4EFE5','#FFC247'),'light':('#102018','#A56A00'),'black':('#000000','#000000'),'white':('#FFFFFF','#FFFFFF'),'gold':('#FFC247','#FFC247')}
+def mark(x,y,size,fg,accent,stroke=2):
+ # Native greeter: 91px tiles, 13px gap/radius, 2px border.
+ colored=fg!=accent
+ glow=(f'<rect x="134" y="30" width="91" height="91" rx="13" fill="{accent}" opacity=".32" filter="url(#accent-glow)"/>' if colored else '')
+ rects=''.join(f'<rect x="{xx}" y="{yy}" width="91" height="91" rx="13" fill="{accent if colored and i==1 else "none"}" fill-opacity="{.22 if colored and i==1 else 1}" stroke="{accent if i==1 else fg}"/>' for i,(xx,yy) in enumerate([(30,30),(134,30),(30,134),(134,134)]))
+ return f'<g transform="translate({x} {y}) scale({size/256})" stroke-width="{stroke}">{glow}{rects}</g>'
+colors={'dark':('#F4EFE5','#FFB12D'),'light':('#102018','#A56A00'),'black':('#000000','#000000'),'white':('#FFFFFF','#FFFFFF'),'gold':('#FFB12D','#FFB12D')}
 manifest=[]
 for variant,(fg,accent) in colors.items():
  for layout in ['icon','stacked','horizontal']:
-  if layout=='icon':w=h=256;body=mark(0,0,256,fg,accent,12)
+  if layout=='icon':w=h=256;body=mark(0,0,256,fg,accent,4)
   elif layout=='stacked':
-   w=h=512;body=mark(128,28,256,fg,accent)+lettering('OUTPOST','bold',61,12,256,367,fg,432)+lettering('Desktop','regular',30,9,256,421,fg,260)
+   w=h=512;body=mark(128,28,256,fg,accent)+lettering('OUTPOST','regular',61,24,256,367,fg,432)+lettering('Desktop','regular',30,9,256,421,fg,260)
   else:
-   w,h=960,256;body=mark(0,0,256,fg,accent)+lettering('OUTPOST','bold',91,16,598,140,fg,646)+lettering('Desktop','regular',38,12,444,201,fg,338)
+   w,h=960,256;body=mark(0,0,256,fg,accent)+lettering('OUTPOST','regular',80,32,598,140,fg,646)+lettering('Desktop','regular',32,10,434,196,fg,338)
   name=f'outpost-{layout}-{variant}'
-  svg=f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-labelledby="title"><title id="title">Outpost Desktop — {layout}, {variant}</title>{body}</svg>\n'
+  svg=f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-labelledby="title"><title id="title">Outpost Desktop — {layout}, {variant}</title><defs><filter id="accent-glow" filterUnits="userSpaceOnUse" x="110" y="6" width="139" height="139"><feGaussianBlur stdDeviation="8"/></filter></defs>{body}</svg>\n'
   (root/'svg'/f'{name}.svg').write_text(svg)
   sizes=[16,24,32,48,64,128,256,512,1024] if layout=='icon' else ([256,512,1024,2048] if layout=='stacked' else [480,960,1920,3840])
   for width in sizes:manifest.append({'source':f'svg/{name}.svg','target':f'png/{layout}/{name}-{width}.png','width':width,'height':round(h*width/w)})

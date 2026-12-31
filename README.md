@@ -1,6 +1,6 @@
 # Outpost logos
 
-Approved direction: **F — Stacked Signature**. The four outlined squares, gold upper-right accent, and widely spaced OUTPOST wordmark define this set. The Desktop descriptor appears in stacked and horizontal layouts.
+Approved direction: **F — Stacked Signature**. Revised to match the website’s native mark: 91-unit tiles, 13-unit gaps and corner radii, 2-unit outlines, translucent gold upper-right fill and a soft glow, with regular-weight, widely spaced OUTPOST lettering. The Desktop descriptor appears in stacked and horizontal layouts.
 
 ## Downloads
 
@@ -15,20 +15,20 @@ Each layout comes in five color variants:
 
 | Filename suffix | Intended use | Main color | Accent |
 | --- | --- | --- | --- |
-| `dark` | Dark backgrounds | Ivory `#F4EFE5` | Gold `#FFC247` |
+| `dark` | Dark backgrounds | Ivory `#F4EFE5` | Gold `#FFB12D` |
 | `light` | Light backgrounds | Forest `#102018` | Dark gold `#A56A00` |
 | `black` | Single-color printing on light backgrounds | Black | Black |
 | `white` | Reversed single-color artwork | White | White |
-| `gold` | Gold-only artwork on dark backgrounds | Gold `#FFC247` | Gold |
+| `gold` | Gold-only artwork on dark backgrounds | Gold `#FFB12D` | Gold |
 
 Use icon-only versions at small sizes. The icon stroke is slightly heavier than the larger signatures for legibility. Do not stretch the artwork or add a background to transparent masters. The light version uses darker gold to improve contrast. These files are the approved F direction translated into consistent vector geometry, rather than traced pixels from the concept sheet.
 
 ## Rebuild
 
-Requires Python with `fonttools` and Node.js with `sharp`. Supply local Arial regular and bold font files; font files are not redistributed. Exported SVG lettering consists solely of paths.
+Requires Python with `fonttools` and Node.js with `sharp`. Supply a local Arial regular font file; the font file is not redistributed. Exported SVG lettering consists solely of paths.
 
 ```sh
-python3 scripts/build.py --regular /path/to/Arial.ttf --bold /path/to/Arial-Bold.ttf
+python3 scripts/build.py --regular /path/to/Arial.ttf
 node scripts/render.cjs
 ```
 
@@ -36,4 +36,4 @@ The renderer verifies PNG dimensions, alpha channels, transparent corners, and n
 
 ## Design review
 
-The original six-direction review sheet is retained at `mockups/01-logo-directions.png`. The user selected F. Production variants follow that selection; the other mockup directions remain concepts.
+The original six-direction review sheet is retained at `mockups/01-logo-directions.png`. The user selected F. Production variants retain F’s layouts with the website-native geometry and lighter typography requested in the follow-up review; the other mockup directions remain concepts.
